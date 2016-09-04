@@ -1,3 +1,7 @@
+## General Info
+* [[Channels]]
+
+## Bots
 * [[Bisectable]]
 * [[Committable]]
 * [[Benchable]]
