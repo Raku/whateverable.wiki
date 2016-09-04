@@ -1,9 +1,9 @@
-# General Info
-## [[Home]]
-## [[Channels]]
+## General Info
+### [[Home]]
+### [[Channels]]
 
-# Bots
-## [[Bisectable]]
-## [[Committable]]
-## [[Benchable]]
-## [[Evalable]]
+## Bots
+### [[Bisectable]]
+### [[Committable]]
+### [[Benchable]]
+### [[Evalable]]
