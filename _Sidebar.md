@@ -1,11 +1,9 @@
-# Foo
-## General Info
-### [[Home]]
-### [[Channels]]
+# General Info
+## [[Home]]
+## [[Channels]]
 
-# Bar
-## Bots
-### [[Bisectable]]
-### [[Committable]]
-### [[Benchable]]
-### [[Evalable]]
+# Bots
+## [[Bisectable]]
+## [[Committable]]
+## [[Benchable]]
+## [[Evalable]]
