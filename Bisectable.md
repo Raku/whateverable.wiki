@@ -40,7 +40,7 @@ Keep in mind that it is mostly a pure binary search, so do not expect it to figu
 ### Specify good and bad commits
 Use ``good=…`` and ``bad=…`` in front of your query. You can use ``=`` or space as a delimiter, it does not matter.
 ```
-<AlexDaniel> bisect: good=2016.02 bad 2016.03 say (^∞).grep({ last })[5] # swapped good and bad revisions
+<AlexDaniel> bisect: good=2016.02 bad 2016.03 say (^∞).grep({ last })[5]
 <bisectable6> AlexDaniel, Exit code is 0 on both starting points (good=2016.02 bad=2016.03), bisecting by using the output
 <bisectable6> AlexDaniel, bisect log: https://gist.github.com/87568a8cf839f8057968340b0ce5e4b8
 <bisectable6> AlexDaniel, (2016-03-18) https://github.com/rakudo/rakudo/commit/6d120ca
