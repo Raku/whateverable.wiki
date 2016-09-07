@@ -1,5 +1,7 @@
 This is an IRC bot for benchmarking code at a given commit of Rakudo. It can be addressed by its full name ('benchable6') or its short name ('bench'). It will run the given code five times and return the minimum amount of time taken.
 
+You can find some extra examples in tests: [[benchable.t|https://github.com/perl6/whateverable/blob/master/t/benchable.t]]
+
 ## Usage examples
 
 ### Basics
