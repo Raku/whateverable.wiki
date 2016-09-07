@@ -2,6 +2,8 @@ This bot is meant to help you find *when* something got broken. If you want to k
 
 Defaults to ``good=2015.12`` and ``bad=HEAD``. Note that there are builds available up to ``2015.10``, so you have to use ``good=2015.10`` if you really want to go that far.
 
+You can find some extra examples in tests: [[bisectable.t|https://github.com/perl6/whateverable/blob/master/t/bisectable.t]]
+
 ## Usage examples
 
 ### Bisect by exit code
