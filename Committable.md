@@ -1,5 +1,7 @@
 This is an IRC bot for running code at a given commit of Rakudo. It can be addressed by its full name ('committable6') or its short name ('commit').
 
+You can find some extra examples in tests: [[bisectable.t|https://github.com/perl6/whateverable/blob/master/t/committable.t]]
+
 ## Usage examples
 
 ### Basics
