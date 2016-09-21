@@ -8,5 +8,5 @@
 ### [[Benchable]]
 ### [[Evalable]]
 
-## For Mainteiners
+## For Maintainers
 ### [[Testing]]
