@@ -1,1 +1,1 @@
-[[Recent Changes|https://github.com/perl6/whateverable/wiki/_history]] [[Atom|https://github.com/perl6/whateverable/wiki.atom]]
+## [[Recent Changes|https://github.com/perl6/whateverable/wiki/_history]] | [[Atom|https://github.com/perl6/whateverable/wiki.atom]]
