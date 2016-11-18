@@ -1,6 +1,6 @@
 This bot is meant to help you find *when* something got broken. If you want to know *if* something has ever worked use [[Committable]] instead.
 
-Defaults to ``good=2015.12`` and ``bad=HEAD``. Note that there are builds available up to ``2015.10``, so you have to use ``good=2015.10`` if you really want to go that far.
+Defaults to ``old=2015.12`` and ``new=HEAD``. Note that there are builds available up to ``2015.07``, so you have to use ``old=2015.07`` if you really want to go that far.
 
 You can find some extra examples in tests: [[bisectable.t|https://github.com/perl6/whateverable/blob/master/t/bisectable.t]]
 
