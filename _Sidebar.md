@@ -7,6 +7,7 @@
 ### [[Committable]]
 ### [[Benchable]]
 ### [[Evalable]]
+### [[Unicodable]]
 
 ## For Maintainers
 ### [[Installation]]
