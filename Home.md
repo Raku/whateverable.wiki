@@ -7,8 +7,12 @@ Help pages:
 * [[Committable]]
 * [[Benchable]]
 * [[Evalable]]
-* [[Sandboxable]]
 * [[Statisfiable]]
 * [[Unicodable]]
 
 See also [latest gists](https://gist.github.com/Whateverable). A lot of usage examples can be found there.
+
+Ideas for new bots:
+* [[Sandboxable]]
+* [[Guessable]]
+* [[REPLable]]
