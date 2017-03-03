@@ -111,3 +111,7 @@ It also supports URLs, but note that you have to provide a direct link to the �
 <AlexDaniel> bisect: https://gist.github.com/atweiden/9d1dfe825ade18a7db54d8e0733ca2e4
 <bisectable6> AlexDaniel, It looks like a URL, but mime type is ‘text/html; charset=utf-8’ while I was expecting ‘text/plain; charset=utf-8’. I can only understand raw links, sorry.
 ```
+
+## Interesting facts
+It is quite fascinating to read the discussion about Bisectable when it was first introduced: https://irclog.perlgeek.de/perl6/2016-05-20#i_12514921
+For example, Bisectable was much dumber at that time, and it seemed that it makes sense to require people to exit properly like if they were doing regular ``git bisect``. Nowadays people rely on Bisectable to find out whether it's output that is different or something else, and also on all of the check for the behavior on starting points.
