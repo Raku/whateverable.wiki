@@ -115,4 +115,4 @@ It also supports URLs, but note that you have to provide a direct link to the â€
 ## Interesting facts
 It is quite fascinating to read the discussion about Bisectable when it was first introduced: https://irclog.perlgeek.de/perl6/2016-05-20#i_12514921
 
-For example, Bisectable was much dumber at that time, and it seemed that it makes sense to require people to exit properly like if they were doing regular ``git bisect``. Nowadays people rely on Bisectable to find out whether it's the output that is different or something else, and also on all of the check for the behavior on starting points.
+For example, Bisectable was much dumber at that time, and it seemed that it makes sense to require people to exit properly like if they were doing regular ``git bisect``. Nowadays people rely on Bisectable to find out whether it's the output that is different or something else, and also on all of the checks for the behavior on starting points.
