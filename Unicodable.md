@@ -2,7 +2,8 @@ This is an IRC bot for getting interested information about unicode characters. 
 
 You can find some extra examples in tests: [[unicodable.t|https://github.com/perl6/whateverable/blob/master/t/unicodable.t]]
 
-## Basics
+## Usage examples
+### Basics
 
 You can search characters by name:
 ```
@@ -41,7 +42,7 @@ You can also use character codes:
 <unicodable6> AlexDaniel, U+0069 LATIN SMALL LETTER I [Ll] (i)
 ```
 
-## Dumping all character properties
+### Dumping all character properties
 Unicodable also provides an extra command to dump all property values of one or more characters:
 ```
 <AlexDaniel> unidump: ½⅔
