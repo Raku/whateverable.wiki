@@ -16,7 +16,7 @@ For two revisions it will give you the size diff:
 > \<AlexDaniel\> bloatable6: 2017.01,HEAD\
 > \<bloatable6\> AlexDaniel, https://gist.github.com/74b5556d3b03ba960c1d4594ac28e575
 
-### More than two revision
+### More than two revisions
 If you pass more than two revisions (or an option that expands into more than two, like ``releases``), then it will give you a size diff of all adjacent versions (in the order that you have specified).
 
 > \<AlexDaniel\> bloatable6: releases\
