@@ -9,6 +9,7 @@
 ### [[Evalable]]
 ### [[Statisfiable]]
 ### [[Unicodable]]
+### [[Bloatable]]
 
 ## For Maintainers
 ### [[Installation]]
