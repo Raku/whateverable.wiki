@@ -31,11 +31,11 @@ If you pass more than two revisions (or an option that expands into more than tw
 ### Other sources
 You can use ``d=…`` or ``-d …`` to specify sources other than ``compileunits``.
 
-\<AlexDaniel\> bloat: d=inlines HEAD\
-\<bloatable6\> AlexDaniel, https://gist.github.com/0ba3dc206874198a5b525ad0a6af1353
+> \<AlexDaniel\> bloat: d=inlines HEAD\
+> \<bloatable6\> AlexDaniel, https://gist.github.com/0ba3dc206874198a5b525ad0a6af1353
 
-\<AlexDaniel\> bloat: -d inputfiles,sections 2017.01,HEAD\
-\<bloatable6\> AlexDaniel, https://gist.github.com/a032c7b8cfe35c8b2084cbfa64834516
+> \<AlexDaniel\> bloat: -d inputfiles,sections 2017.01,HEAD\
+> \<bloatable6\> AlexDaniel, https://gist.github.com/a032c7b8cfe35c8b2084cbfa64834516
 
 > \<AlexDaniel\> bloat: d=uhmm… 2017.01,HEAD\
 > \<bloatable6\> AlexDaniel, No such data source: uhmm… (Did you mean one of these: armembers compileunits inlines inputfiles sections segments symbols ?)
