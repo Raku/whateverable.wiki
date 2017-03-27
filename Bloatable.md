@@ -22,12 +22,6 @@ If you pass more than two revisions (or an option that expands into more than tw
 > \<AlexDaniel\> bloatable6: releases\
 > \<bloatable6\> AlexDaniel, https://gist.github.com/11ee3f696261c7f9a2e4f499b549528c
 
-### More than two revisions
-If you pass more than two revisions (or an option that expands into more than two, like ``releases``), then it will give you a size diff of all adjacent versions (in the order that you have specified).
-
-> \<AlexDaniel\> bloatable6: releases\
-> \<bloatable6\> AlexDaniel, https://gist.github.com/11ee3f696261c7f9a2e4f499b549528c
-
 ### Other sources
 You can use ``d=…`` or ``-d …`` to specify sources other than ``compileunits``.
 
