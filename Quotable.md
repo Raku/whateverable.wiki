@@ -1,6 +1,6 @@
 **⚠ This bot is experimental**
 
-This is an IRC bot for searching messages it the IRC log. It can be addressed by its full name ('quotable6') or its short name ('quote').
+This is an IRC bot for searching messages in the IRC log. It can be addressed by its full name ('quotable6') or its short name ('quote').
 
 These channels are searched: ``#perl6-dev``, ``#perl6``, ``#p6dev``, ``#moarvm``.
 
