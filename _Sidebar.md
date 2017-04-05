@@ -10,6 +10,7 @@
 ### [[Statisfiable]]
 ### [[Unicodable]]
 ### [[Bloatable]]
+### [[Quotable]]
 
 ## For Maintainers
 ### [[Installation]]
