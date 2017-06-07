@@ -1,0 +1,14 @@
+This is an IRC bot for grepping through the module ecosystem. It can be addressed by its full name ('greppable6') or its short name ('grep').
+
+Functionally it does ``git grep -i -I --perl-regexp --line-number -e …`` inside [perl6-all-modules](https://github.com/moritz/perl6-all-modules) repository. You can do it yourself just as easily, with the only exception that you won't get links to the sources.
+
+You can find some extra examples in tests: [[greppable.t|https://github.com/perl6/whateverable/blob/master/t/benchable.t]]
+
+**⚠ please note that it takes a perl*5* regex, not something else.**
+
+## Usage examples
+
+### Basics
+> \<eveo\> greppable6: storage_test333
+> \<greppable6\> eveo, https://gist.github.com/eac0b1f3637b6a1ecce40295b21944b6
+> \<eveo\> Some module created that in my ~/ :S how rude
