@@ -11,6 +11,7 @@
 ### [[Unicodable]]
 ### [[Bloatable]]
 ### [[Quotable]]
+### [[Greppable]]
 
 ## For Maintainers
 ### [[Installation]]
