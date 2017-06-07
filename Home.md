@@ -11,6 +11,7 @@ Help pages:
 * [[Unicodable]]
 * [[Bloatable]]
 * [[Quotable]]
+* [[Greppable]]
 
 See also [latest gists](https://gist.github.com/Whateverable). A lot of usage examples can be found there.
 
