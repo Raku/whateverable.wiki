@@ -9,6 +9,6 @@ You can find some extra examples in tests: [[greppable.t|https://github.com/perl
 ## Usage examples
 
 ### Basics
-> \<eveo\> greppable6: storage_test333
-> \<greppable6\> eveo, https://gist.github.com/eac0b1f3637b6a1ecce40295b21944b6
-> \<eveo\> Some module created that in my ~/ :S how rude
+> \<eveo\> greppable6: storage_test333<br>
+> \<greppable6\> eveo, https://gist.github.com/eac0b1f3637b6a1ecce40295b21944b6<br>
+> \<eveo\> Some module created that in my ~/ :S how rude<br>
