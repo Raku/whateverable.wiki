@@ -112,6 +112,12 @@ It also supports URLs, but note that you have to provide a direct link to the �
 <bisectable6> AlexDaniel, It looks like a URL, but mime type is ‘text/html; charset=utf-8’ while I was expecting ‘text/plain; charset=utf-8’. I can only understand raw links, sorry.
 ```
 
+## FAQ
+
+> I don't get it, the exit code and output are all exactly identical for every step in the bisect log?
+
+Yes, this is possible if the offending commit is the last one (i.e. HEAD).
+
 ## Interesting facts
 It is quite fascinating to read the discussion about Bisectable when it was first introduced: https://irclog.perlgeek.de/perl6/2016-05-20#i_12514921
 
