@@ -12,6 +12,7 @@
 ### [[Bloatable]]
 ### [[Quotable]]
 ### [[Greppable]]
+### [[Coverable]]
 
 ## For Maintainers
 ### [[Installation]]
