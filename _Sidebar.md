@@ -3,16 +3,16 @@
 ### [[Channels]]
 
 ## Bots
-### [[Bisectable]]
-### [[Committable]]
 ### [[Benchable]]
+### [[Bisectable]]
+### [[Bloatable]]
+### [[Committable]]
+### [[Coverable]]
 ### [[Evalable]]
+### [[Greppable]]
+### [[Quotable]]
 ### [[Statisfiable]]
 ### [[Unicodable]]
-### [[Bloatable]]
-### [[Quotable]]
-### [[Greppable]]
-### [[Coverable]]
 
 ## For Maintainers
 ### [[Installation]]
