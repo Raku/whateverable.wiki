@@ -1,4 +1,4 @@
-These bots run as ``bisectable6``, ``committable6``, ``evalable6`` and ``benchable6`` on ``#perl6``, ``#perl6-dev`` and ``#whateverable`` channels.
+These bots run as ``benchable6``, ``bisectable6``, ``bloatable6``, ``committable6``, ``coverable6``, ``evalable6``, ``greppable6``, ``quotable6``, ``statisfiable6``, ``unicodable6`` on ``#perl6``, ``#perl6-dev``, ``#moarvm``, and ``#whateverable`` channels.
 
 Currently ``AlexDaniel`` and ``MasterDuke`` are maintaining them.
 
