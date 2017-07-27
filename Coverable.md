@@ -10,5 +10,8 @@ The output will be a table where the first column is links to the file/line(s) c
 > \<MasterDuke\> coverable6: HEAD say "hi"<br>
 > \<greppable6\> MasterDuke, https://gist.github.com/4a4a6189e07675b53a4e747c046c5bb5<br>
 
+### Result filtering
+By default coverable will grep for ``SETTING::``, but you can provide your own pattern:
+
 > \<MasterDuke\> coverable6: 2017.06 grep=SETTING|Perl6  say "hi"<br>
 > \<greppable6\> MasterDuke, https://gist.github.com/9fbca2dcf2e9e4f816fbc05069803283<br>
