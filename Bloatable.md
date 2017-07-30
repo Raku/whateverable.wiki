@@ -1,5 +1,7 @@
 This is an IRC bot for running [bloaty](https://github.com/google/bloaty) on ``libmoar.so`` files of MoarVM. It can be addressed by its full name ('bloatable6') or its short name ('bloat' or 'bloaty'). It will run [bloaty](https://github.com/google/bloaty) and pass one or more ``libmoar.so`` files from different revisions of MoarVM.
 
+You can find some extra examples in tests: [[bloatable.t|https://github.com/perl6/whateverable/blob/master/t/bloatable.t]]
+
 ## Usage examples
 
 ### One revision
