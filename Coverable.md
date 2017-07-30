@@ -4,7 +4,7 @@ The output will be a table where the first column is links to the file/line(s) c
 
 You can find some extra examples in tests: [[coverable.t|https://github.com/perl6/whateverable/blob/master/t/coverable.t]]
 
-**⚠ please note that it takes a perl*5* regex, not something else.**
+**⚠ please note that the ``grep=`` option takes a perl*5* regex, not something else.**
 
 ## Usage examples
 
