@@ -4,6 +4,8 @@ Defaults to ``old=2015.12`` and ``new=HEAD``. Note that there are builds availab
 
 You can find some extra examples in tests: [[bisectable.t|https://github.com/perl6/whateverable/blob/master/t/bisectable.t]]
 
+**⚠ If you want to find which commit caused a change in performance, use [[Benchable]]. Bisectable does not guarantee consistent or meaningful timings.**
+
 ## Usage examples
 
 ### Bisect by exit code
