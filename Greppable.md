@@ -10,5 +10,5 @@ You can find some extra examples in tests: [[greppable.t|https://github.com/perl
 
 ### Basics
 > \<eveo\> greppable6: storage_test333<br>
-> \<greppable6\> eveo, https://gist.github.com/eac0b1f3637b6a1ecce40295b21944b6<br>
+> \<greppable6\> eveo, https://gist.github.com/0cfe4ad671fd71697c865876f9efcf45<br>
 > \<eveo\> Some module created that in my ~/ :S how rude<br>
