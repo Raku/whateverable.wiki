@@ -15,6 +15,7 @@ Help pages:
 * [[Quotable]]
 * [[Greppable]]
 * [[Coverable]]
+* [[Releaseable]]
 
 See also [latest gists](https://gist.github.com/Whateverable). A lot of usage examples can be found there.
 
