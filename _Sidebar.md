@@ -13,6 +13,7 @@
 ### [[Quotable]]
 ### [[Statisfiable]]
 ### [[Unicodable]]
+### [[Releasable]]
 
 ## For Maintainers
 ### [[Installation]]
