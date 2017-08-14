@@ -10,6 +10,8 @@ If you are a release manager, there are a few other tricks to learn. At this poi
 
 If you don't want to commit the changelog yet, just upload it somewhere and give it to the bot (``releaseble6: changelog https://….…/…/…``). There's no way to ignore some commits this way, but it should be good enough for what you are doing.
 
+Note that the bot accepts various commands (``status``, ``changelog``, ``when``, etc.), but they perform exactly the same.
+
 You can find some extra examples in tests: [[releasable.t|https://github.com/perl6/whateverable/blob/master/t/releasable.t]]
 
 ## Usage examples
