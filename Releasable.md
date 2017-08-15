@@ -16,7 +16,7 @@ You can find some extra examples in tests: [[releasable.t|https://github.com/per
 
 ## Usage examples
 
-> \<AlexDaniel\> releasable6: status
-> \<releasable6\> AlexDaniel, Next release in 4 days and ≈22 hours. 3 blockers. Changelog for this release was not started yet
+> \<AlexDaniel\> releasable6: status<br>
+> \<releasable6\> AlexDaniel, Next release in 4 days and ≈22 hours. 3 blockers. Changelog for this release was not started yet<br>
 > \<releasable6\> AlexDaniel, Details: https://gist.github.com/03d0c3bbcd3b966773b2432056b27da3
 
