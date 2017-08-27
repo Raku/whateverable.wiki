@@ -2,6 +2,8 @@ This is an IRC bot for running [bloaty](https://github.com/google/bloaty) on ``l
 
 You can find some extra examples in tests: [[bloatable.t|https://github.com/perl6/whateverable/blob/master/t/bloatable.t]]
 
+⚠ **Note that ``bloatable``, unlike other bots, only accepts MoarVM SHAs (not rakudo ones).**
+
 ## Usage examples
 
 ### One revision
@@ -9,8 +11,6 @@ You can find some extra examples in tests: [[bloatable.t|https://github.com/perl
 > \<bloatable6\> AlexDaniel, https://gist.github.com/3b6b9ee10b9d28fd38058055c5bd2974
 
 See some explanation in [bloaty README](https://github.com/google/bloaty/blob/master/README.md).
-
-Also note that ``bloatable``, unlike other bots, only accepts MoarVM SHAs (not rakudo ones).
 
 ### Two revisions
 For two revisions it will give you the size diff:
