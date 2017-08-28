@@ -16,6 +16,7 @@ Help pages:
 * [[Greppable]]
 * [[Coverable]]
 * [[Releasable]]
+* [[Nativecallable]]
 
 See also [latest gists](https://gist.github.com/Whateverable). A lot of usage examples can be found there.
 
