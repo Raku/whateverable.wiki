@@ -10,6 +10,7 @@
 ### [[Coverable]]
 ### [[Evalable]]
 ### [[Greppable]]
+### [[Nativecallable]]
 ### [[Quotable]]
 ### [[Statisfiable]]
 ### [[Unicodable]]
