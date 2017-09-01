@@ -14,6 +14,10 @@ You can find some extra examples in tests: [[squashable.t|https://github.com/per
 > \<AlexDaniel\> squashable6test: ``quiet``<br>
 > \<squashable6\> AlexDaniel, .oO( Mmmm… pizza! )
 
+However, it will keep announcing first contributions:
+
+> \<squashable6test\> 🍕🍕🍕  First contribution by AlexDaniel++! ♥
+
 #### Turn notifications on
 > \<AlexDaniel\> squashable6test: ``loud``<br>
 > \<squashable6\> AlexDaniel, ALRIGHT, LET'S DO IT!!!
