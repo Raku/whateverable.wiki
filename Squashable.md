@@ -16,7 +16,7 @@ You can find some extra examples in tests: [[squashable.t|https://github.com/per
 
 However, it will keep announcing first contributions:
 
-> \<squashable6test\> 🍕🍕🍕  First contribution by AlexDaniel++! ♥
+> \<squashable6\> 🍕🍕🍕  First contribution by AlexDaniel++! ♥
 
 #### Turn notifications on
 > \<AlexDaniel\> squashable6test: ``loud``<br>
