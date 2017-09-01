@@ -10,6 +10,7 @@ You can find some extra examples in tests: [[squashable.t|https://github.com/per
 > \<AlexDaniel\> squashable6test: ``status``<br>
 > \<squashable6\> AlexDaniel, Next SQUASHathon in ≈1 hour (2017-09-02 UTC-12⌁UTC+14)
 
+<br><br>
 
 > \<AlexDaniel\> squashable6: ``status``<br>
 > \<squashable6\> AlexDaniel, 🍕 SQUASHathon is in progress! The end of the event in 1 day and ≈18 hours<br>
