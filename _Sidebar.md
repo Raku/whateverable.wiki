@@ -13,6 +13,7 @@
 ### [[Nativecallable]]
 ### [[Quotable]]
 ### [[Statisfiable]]
+### [[Squashable]]
 ### [[Unicodable]]
 ### [[Releasable]]
 
