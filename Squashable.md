@@ -16,6 +16,11 @@ You can find some extra examples in tests: [[squashable.t|https://github.com/per
 > \<squashable6\> AlexDaniel, 🍕 SQUASHathon is in progress! The end of the event in 1 day and ≈18 hours<br>
 > \<squashable6\> AlexDaniel, Log and stats: https://gist.github.com/a4e73e3b486fa324eab9c5bb9a18c2e7
 
+#### Status of a previous event
+
+> \<AlexDaniel\> squashable6test: ``status 2017-09-02``<br>
+> \<squashable6\> AlexDaniel, Log and stats: https://gist.github.com/dea42c24fedc2c39f32ad87ead7ce780
+
 #### Turn notifications off
 > \<AlexDaniel\> squashable6test: ``quiet``<br>
 > \<squashable6\> AlexDaniel, .oO( Mmmm… pizza! )
