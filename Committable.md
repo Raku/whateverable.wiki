@@ -80,5 +80,5 @@ Note that you have to provide a “raw” link. It does not care if it is on git
 
 ```
 <AlexDaniel> committable6: HEAD https://www.wikipedia.org/
-<committable6> AlexDaniel, It looks like a URL, but mime type is ‘text/html’ while I was expecting ‘text/plain; charset=utf-8’. I can only understand raw links, sorry.
+<committable6> AlexDaniel, It looks like a URL, but mime type is ‘text/html’ while I was expecting something with ‘text/plain’ or ‘perl’ in it. I can only understand raw links, sorry.
 ```
