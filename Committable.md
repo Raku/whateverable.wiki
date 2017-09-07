@@ -1,4 +1,4 @@
-This is an IRC bot for running code at a given commit of Rakudo. It can be addressed by its full name ('committable6') or its short name ('commit').
+This is an IRC bot for running code at a given commit of Rakudo. It can be addressed by its full name ('committable6') or its short names ('commit', 'c').
 
 You can find some extra examples in tests: [[committable.t|https://github.com/perl6/whateverable/blob/master/t/committable.t]]
 
