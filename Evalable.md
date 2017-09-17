@@ -22,7 +22,7 @@ Often times people wonder how can it guess which messages are supposed to be eva
 [The code](https://github.com/perl6/whateverable/blob/1e5270241ce77121b56a8eae0823f9bf5c889a6d/bin/Evalable.p6#L43-L60) for it is rather confusing, but [**@ipatrol**](https://github.com/ipatrol)++ wrote a nice simple explanation:
 > So it only works on “say”, intentionally omits “say I”, omits
 > anything that ends in a period, question mark, or exclamation
-> point, automatically operates on ｢say “…”｣, and otherwise
+> point, automatically operates on ``say “…”``, and otherwise
 > requires a word/nonword character ratio of 10 or less.
 
-These rules were created by grepping through IRC history with Quotable.
+These rules were created by grepping through IRC history with [[Quotable]].
