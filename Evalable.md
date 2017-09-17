@@ -9,8 +9,15 @@ While it has never been a goal to replace camelia, over the months ``committable
 ## Usage examples
 
 ### Basics
+> \<AlexDaniel\> eval: say 42<br>
+> \<evalable6\> AlexDaniel, rakudo-moar 488ca6f06: OUTPUT: «42»<br>
+
+### Camelia replacement
 > \<AlexDaniel\> m: say 42<br>
-> \<evalable6\> AlexDaniel, rakudo-moar 488ca6f06: OUTPUT: «42»
+> \<camelia\> rakudo-moar 488ca6: OUTPUT: «42␤»<br>
+> `*** camelia (~p6eval@ns1.niner.name) has quit: Ping timeout: 264 seconds`<br>
+> \<AlexDaniel\> m: say 42<br>
+> \<evalable6\> AlexDaniel, rakudo-moar 488ca6f06: OUTPUT: «42»<br>
 
 ### Magical code auto-detection
 > \<AlexDaniel\> say you forget to start your message with “m:”<br>
