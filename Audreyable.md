@@ -1,4 +1,4 @@
-**⚠ This bot is experimental**
+**⚠ This is an experimental bot that is staged for removal. You can save it by finding something useful that can be done by this bot!**
 
 This is an IRC bot that is supposed to keep our community up to high standards (which were largely set by Audrey Tang++).
 
