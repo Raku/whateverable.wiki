@@ -3,7 +3,6 @@
 ### [[Channels]]
 
 ## Bots
-### [[Audreyable]]
 ### [[Benchable]]
 ### [[Bisectable]]
 ### [[Bloatable]]
@@ -15,6 +14,7 @@
 ### [[Quotable]]
 ### [[Statisfiable]]
 ### [[Squashable]]
+### [[Tangible]]
 ### [[Unicodable]]
 ### [[Releasable]]
 
