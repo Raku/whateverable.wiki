@@ -1,6 +1,6 @@
 This is an IRC bot for the [Monthly Bug Squash Day (a.k.a. Community Bug SQUASHathon)](https://github.com/rakudo/rakudo/wiki/Monthly-Bug-Squash-Day). It can be addressed by its full name ('squashable6') or its short name ('squash'). It can tell you when the next even is going to happen and what's the current status of the active event. Also, it will also announce changes to the repo.
 
-You can find some extra examples in tests: [[squashable.t|https://github.com/perl6/whateverable/blob/master/t/squashable.t]]
+~~You can find some extra examples in tests: [[squashable.t|https://github.com/perl6/whateverable/blob/master/t/squashable.t]]~~
 
 ## Usage examples
 
