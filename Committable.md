@@ -21,6 +21,10 @@ You can find some extra examples in tests: [[committable.t|https://github.com/pe
 <committable6> AlexDaniel, ¦«2015.10,2015.11»: Perl 6 (6.b)␤¦«2015.12,2016.02,2016.03,2016.04,2016.05,2016.06,2016.07,2016.08,HEAD»: Perl 6 (6.c)
 ```
 
+`6.c` releases have a shortcut:
+> \<AlexDaniel\> 6c: say (42, 24).pick
+> \<committable6\> AlexDaniel, ¦2015.12,2016.02,2016.07.1,2016.08.1,2016.09,2016.10,2017.01,2017.03,2017.05,2017.08,2017.10,2017.11: «24» ¦2016.01.1,2016.03,2016.04,2016.05,2016.06,2016.11,2016.12,2017.02,2017.04.3,2017.06,2017.07,2017.09,HEAD(1668b4f): «42»
+
 ### Large output
 If the output is too big to fit into one IRC message, it will be uploaded and you will be given a link.
 ```
