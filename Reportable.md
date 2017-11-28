@@ -6,17 +6,17 @@ You can find some extra examples in tests: [[reportable.t|https://github.com/per
 
 ### Basics
 To list all existing snapshots:
-> \<AlexDaniel\> reportable6: `list`
+> \<AlexDaniel\> reportable6: `list`<br>
 > \<reportable6\> AlexDaniel, https://gist.github.com/3cb0fc7d9abb05a896b523f728814147
 
 To generate a report:
-\<AlexDaniel\> reportable6: `2017-10-06T02:26:20Z` `2017-11-28T12:00:00Z`
-\<reportable6\> AlexDaniel, OK, working on it! This may take up to 40 seconds
+\<AlexDaniel\> reportable6: `2017-10-06T02:26:20Z` `2017-11-28T12:00:00Z`<br>
+\<reportable6\> AlexDaniel, OK, working on it! This may take up to 40 seconds<br>
 \<reportable6\> AlexDaniel, https://gist.github.com/5ea96598fb71770d0972577eefd49caf
 
 You don't have to be very specific (it will use the first snapshot on that day, month, or year):
-> \<AlexDaniel\> reportable6: `2017-10-06` `2017-11-28`
-> \<reportable6\> AlexDaniel, OK, working on it! This may take up to 40 seconds
+> \<AlexDaniel\> reportable6: `2017-10-06` `2017-11-28`<br>
+> \<reportable6\> AlexDaniel, OK, working on it! This may take up to 40 seconds<br>
 > \<reportable6\> AlexDaniel, https://gist.github.com/5552caf2803bb491aaa9f497e6543a4a
 
 ### Upcoming commands
