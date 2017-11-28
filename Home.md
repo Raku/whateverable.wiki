@@ -19,6 +19,7 @@ Help pages:
 * [[Nativecallable]]
 * [[Squashable]]
 * [[Tangible]]
+* [[Reportable]]
 
 See also [latest gists](https://gist.github.com/Whateverable). A lot of usage examples can be found there.
 
