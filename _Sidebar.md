@@ -12,11 +12,13 @@
 ### [[Greppable]]
 ### [[Nativecallable]]
 ### [[Quotable]]
+### [[Releasable]]
+### [[Reportable]]
 ### [[Statisfiable]]
 ### [[Squashable]]
 ### [[Tangible]]
 ### [[Unicodable]]
-### [[Releasable]]
+
 
 ## For Maintainers
 ### [[Installation]]
