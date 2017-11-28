@@ -5,7 +5,7 @@ You can find some extra examples in tests: [[reportable.t|https://github.com/per
 ## Usage examples
 
 ### Basics
-To list all existing snapshots:
+To list existing snapshots:
 > \<AlexDaniel\> reportable6: `list`<br>
 > \<reportable6\> AlexDaniel, https://gist.github.com/3cb0fc7d9abb05a896b523f728814147
 
