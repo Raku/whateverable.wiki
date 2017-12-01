@@ -21,6 +21,7 @@ You don't have to be very specific (it will use the first snapshot on that day, 
 
 ### Upcoming commands
 These are not implemented yet:
+* `daily`
 * `weekly`
 * `monthly`
 * `yearly`
