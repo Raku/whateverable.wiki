@@ -1,9 +1,10 @@
 ## Dependencies
-The following dependencies are required:
+Use `zef` to install dependencies:
+```bash
+zef install --deps-only .
 ```
-Sake  IRC::Client  File::Temp  File::Directory::Tree  HTTP::UserAgent  IO::Socket::SSL  Pastebin::Gist  SVG::Plot  Stats JSON::Fast  Text::Diff::Sift4  Terminal::ANSIColor  IRC::TextColor  Config::INI  App::GPTrixie  Number::Denominate  HTTP::Server::Async  Digest  Digest::HMAC
-```
-Also it needs ``gccxml`` debian package or its equivalent.
+
+Also you will need ``gccxml`` debian package or its equivalent.
 
 ## Building Rakudo
 Run ``build.p6`` script periodically to process new commits. Basically, that's it.
