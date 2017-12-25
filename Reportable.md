@@ -2,6 +2,8 @@ This is an IRC bot for generating reports of changes in rakudo RT and GitHub iss
 
 ~~You can find some extra examples in tests: [[reportable.t|https://github.com/perl6/whateverable/blob/master/t/reportable.t]]~~
 
+See also: [Weekly, Monthly and Yearly reports](https://github.com/rakudo/rakudo/wiki/Ticket-updates)
+
 ## Usage examples
 
 ### Basics
