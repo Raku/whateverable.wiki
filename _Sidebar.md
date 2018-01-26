@@ -16,7 +16,6 @@
 ### [[Reportable]]
 ### [[Statisfiable]]
 ### [[Squashable]]
-### [[Tangible]]
 ### [[Unicodable]]
 
 
