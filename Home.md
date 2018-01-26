@@ -18,7 +18,6 @@ Help pages:
 * [[Releasable]]
 * [[Nativecallable]]
 * [[Squashable]]
-* [[Tangible]]
 * [[Reportable]]
 
 See also [latest gists](https://gist.github.com/Whateverable). A lot of usage examples can be found there.
@@ -27,3 +26,4 @@ Ideas for new bots:
 * [[Sandboxable]]
 * [[Guessable]]
 * [[REPLable]]
+* [[Tangible]]
