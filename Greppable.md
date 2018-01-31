@@ -21,5 +21,5 @@ You can find some extra examples in tests: [[greppable.t|https://github.com/perl
 > \<greppable6> AlexDaniel, 1437 lines, 130 modules: https://gist.github.com/d507c8c3cd9894af70b15948531e6328
 
 ### Searching for filenames
-> \<AlexDaniel\> treegrep: foo
+> \<AlexDaniel\> treegrep: ``foo``<br>
 > \<greppable6\> AlexDaniel, https://gist.github.com/789a17183d5972ccc745ac85b11817f9
