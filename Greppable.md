@@ -10,12 +10,12 @@ You can find some extra examples in tests: [[greppable.t|https://github.com/perl
 
 ### Basics
 > \<eveo\> greppable6: ``storage_test333``<br>
-> \<greppable6\> eveo, https://gist.github.com/0cfe4ad671fd71697c865876f9efcf45<br>
+> \<greppable6\> eveo, 3 lines, 1 modules: https://gist.github.com/76a6e4ae6474dadee2bc0abb154f0892
 > \<eveo\> Some module created that in my ~/ :S how rude
 
 > \<AlexDaniel> greppable6: ``LEAVE``<br>
-> \<greppable6> AlexDaniel, https://gist.github.com/63cd9da70c23a9886f8c8971ab239489
+> \<greppable6> AlexDaniel, 474 lines, 85 modules: https://gist.github.com/d75cc278d6cfd295e3c22778855a304e
 
 ### Case-insensitive search
 > \<AlexDaniel> greppable6: ``(?i)password``<br>
-> \<greppable6> AlexDaniel, https://gist.github.com/ef29995428d5b02253853659d994e806
+> \<greppable6> AlexDaniel, 1437 lines, 130 modules: https://gist.github.com/d507c8c3cd9894af70b15948531e6328
