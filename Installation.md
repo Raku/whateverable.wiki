@@ -18,7 +18,7 @@ rakudobrew rehash
 For [[Nativecallable]] you will need ``castxml`` debian package or its equivalent (``gccxml`` should also work fine).
 
 ## Building Rakudo
-This is only needed if you want to run [Bisectable], [Evalable], [Committable] and possibly some other bots.
+This is only needed if you want to run [[Bisectable]], [[Evalable]], [[Committable]] and possibly some other bots.
 
 Run ``build.p6`` script periodically to process new commits. Basically, that's it.
 
