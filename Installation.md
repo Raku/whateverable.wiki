@@ -39,4 +39,4 @@ systemctl daemon-reload
 ```
 These files are technically not runnable as *user* systemd services. For example ``PrivateTmp`` is ignored in user services, but whateverables rely on it for a few reasons.
 
-Once installed you'll be able to restart the bots from user ``bisectable`` by simply killing them from ``top``. Once killed, the service will be restarted automatically. If you have to update the service files, then you'll need root access.
+Once installed you'll be able to restart the bots from user ``bisectable`` by simply running ``sake kill:botname`` (e.g. ``sake kill:unicodable``). Once killed, the service will be restarted automatically. If you have to update the service files, then you'll need root access.
