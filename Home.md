@@ -22,8 +22,10 @@ Help pages:
 
 See also [latest gists](https://gist.github.com/Whateverable). A lot of usage examples can be found there.
 
-Ideas for new bots:
+💡 Ideas for new bots:
 * [[Sandboxable]]
 * [[Guessable]]
 * [[REPLable]]
+
+⚰️ Removed bots:
 * [[Tangible]]
