@@ -11,6 +11,7 @@
 ### [[Evalable]]
 ### [[Greppable]]
 ### [[Nativecallable]]
+### [[Notable]]
 ### [[Quotable]]
 ### [[Releasable]]
 ### [[Reportable]]
