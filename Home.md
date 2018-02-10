@@ -20,6 +20,7 @@ Help pages:
 * [[Squashable]]
 * [[Reportable]]
 * [[Notable]]
+* [[Shareable]]
 
 See also [latest gists](https://gist.github.com/Whateverable). A lot of usage examples can be found there.
 
