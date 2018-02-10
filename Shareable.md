@@ -25,3 +25,12 @@ lrzip -dqo - -- "$PATH-TO-ARCHIVE" | tar x --absolute-names -- "/tmp/whateverabl
 
 > \<AlexDaniel\> shareable6: 2015.12<br>
 > \<shareable6\> AlexDaniel, https://whateverable.6lang.org/2015.12
+
+## MoarVM builds and other things
+MoarVM builds are also available. Then link will look like this:
+* https://whateverable.6lang.org/HEAD?type=moarvm
+
+Also, if you want to specify the architecture, use this full syntax:
+* https://whateverable.6lang.org/HEAD?arch=linux-x86_64&type=moarvm
+
+The server will return 404 if it cannot satisfy your request.
