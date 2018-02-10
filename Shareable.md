@@ -14,6 +14,7 @@ With [**lrz**](https://github.com/ckolivas/lrzip) archives, use this:
 ```bash
 lrzip -dqo - -- "$PATH-TO-ARCHIVE" | tar x --absolute-names -- "/tmp/whateverable/rakudo-moar/$SHA_OF_REQUIRED_BULID"
 ```
+You don't necessarily have to specify some specific path with **lrz** archives, but keep in mind that every archive contains *many* builds.
 
 ## Bot usage examples
 
