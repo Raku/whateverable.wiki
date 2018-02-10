@@ -17,11 +17,11 @@ lrzip -dqo - -- "$PATH-TO-ARCHIVE" | tar x --absolute-names -- "/tmp/whateverabl
 
 ## Bot usage examples
 
-> \<AlexDaniel\> shareable: HEAD
+> \<AlexDaniel\> shareable: HEAD<br>
 > \<shareable\> AlexDaniel, https://whateverable.6lang.org/HEAD
 
-> \<AlexDaniel\>shareable6: f583f22
+> \<AlexDaniel\>shareable6: f583f22<br>
 > \<shareable6\> AlexDaniel, https://whateverable.6lang.org/f583f22
 
-> \<AlexDaniel\> shareable6: 2015.12
+> \<AlexDaniel\> shareable6: 2015.12<br>
 > \<shareable6\> AlexDaniel, https://whateverable.6lang.org/2015.12
