@@ -18,6 +18,7 @@
 ### [[Statisfiable]]
 ### [[Squashable]]
 ### [[Unicodable]]
+### [[Shareable]]
 
 
 ## For Maintainers
