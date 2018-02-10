@@ -1,0 +1,27 @@
+This is an IRC bot that makes rakudo builds produced by Whateverable publicly available. It can be addressed by its full name ('shareable6').
+
+~You can find some extra examples in tests: [[shareable.t|https://github.com/perl6/whateverable/blob/master/t/shareable.t]]~
+
+## ⚠ How to use these files
+As of today, rakudo is not relocatable. For that reason the tars contain *absolute paths*, so you have to extract these archives accordingly.
+
+With **zstd** archives, use this:
+```bash
+zstd -dqc -- "$PATH-TO-ARCHIVE" | tar x --absolute-names
+```
+
+With **lrz** archives, use this:
+```bash
+lrzip -dqo - -- "$PATH-TO-ARCHIVE" | tar --extract --absolute-names -- "/tmp/whateverable/rakudo-moar/$SHA_OF_REQUIRED_BULID";
+```
+
+## Bot usage examples
+
+> \<AlexDaniel\> shareable: HEAD
+> \<shareable\> AlexDaniel, https://whateverable.6lang.org/HEAD
+
+> \<AlexDaniel\>shareable6: f583f22
+> \<shareable6\> AlexDaniel, https://whateverable.6lang.org/f583f22
+
+> \<AlexDaniel\> shareable6: 2015.12
+> \<shareable6\> AlexDaniel, https://whateverable.6lang.org/2015.12
