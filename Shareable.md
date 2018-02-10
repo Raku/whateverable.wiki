@@ -3,7 +3,7 @@ This is an IRC bot that makes rakudo builds produced by Whateverable publicly av
 ~You can find some extra examples in tests: [[shareable.t|https://github.com/perl6/whateverable/blob/master/t/shareable.t]]~
 
 ## ⚠ How to use these files
-As of today, rakudo is not relocatable. For that reason the tars contain *absolute paths*, so you have to extract these archives accordingly. Note that the build will be located in `/tmp/whateverable/rakudo-moar/SOME-SHA/`.
+As of today, rakudo is not relocatable. For that reason the tars contain *absolute paths*, so you have to extract these archives accordingly. Note that the build will be located in `/tmp/whateverable/rakudo-moar/SOME-SHA/`. Also, as of today these files are only useful for you if you're on linux x86_64.
 
 With [**zstd**](https://github.com/facebook/zstd/) archives, use this:
 ```bash
