@@ -12,7 +12,7 @@ zstd -dqc -- "$PATH-TO-ARCHIVE" | tar x --absolute-names
 
 With **lrz** archives, use this:
 ```bash
-lrzip -dqo - -- "$PATH-TO-ARCHIVE" | tar --extract --absolute-names -- "/tmp/whateverable/rakudo-moar/$SHA_OF_REQUIRED_BULID";
+lrzip -dqo - -- "$PATH-TO-ARCHIVE" | tar --extract --absolute-names -- "/tmp/whateverable/rakudo-moar/$SHA_OF_REQUIRED_BULID"
 ```
 
 ## Bot usage examples
