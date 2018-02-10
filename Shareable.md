@@ -5,12 +5,12 @@ This is an IRC bot that makes rakudo builds produced by Whateverable publicly av
 ## ⚠ How to use these files
 As of today, rakudo is not relocatable. For that reason the tars contain *absolute paths*, so you have to extract these archives accordingly.
 
-With **zstd** archives, use this:
+With [**zstd**](https://github.com/facebook/zstd/) archives, use this:
 ```bash
 zstd -dqc -- "$PATH-TO-ARCHIVE" | tar x --absolute-names
 ```
 
-With **lrz** archives, use this:
+With [**lrz**](https://github.com/ckolivas/lrzip) archives, use this:
 ```bash
 lrzip -dqo - -- "$PATH-TO-ARCHIVE" | tar x --absolute-names -- "/tmp/whateverable/rakudo-moar/$SHA_OF_REQUIRED_BULID"
 ```
