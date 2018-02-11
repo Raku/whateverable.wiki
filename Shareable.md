@@ -7,14 +7,19 @@ As of today, rakudo is not relocatable. For that reason the tars contain *absolu
 
 With [**zstd**](https://github.com/facebook/zstd/) archives, use this:
 ```bash
-zstd -dqc -- "$PATH-TO-ARCHIVE" | tar x --absolute-names
+zstd -dqc -- "$PATH-TO-ARCHIVE" | tar -x --absolute-names
 ```
 
 With [**lrz**](https://github.com/ckolivas/lrzip) archives, use this:
 ```bash
-lrzip -dqo - -- "$PATH-TO-ARCHIVE" | tar x --absolute-names -- "/tmp/whateverable/rakudo-moar/$SHA_OF_REQUIRED_BULID"
+lrzip -dqo - -- "$PATH-TO-ARCHIVE" | tar -x --absolute-names -- "/tmp/whateverable/rakudo-moar/$SHA_OF_REQUIRED_BULID"
 ```
 You don't necessarily have to specify some specific path with **lrz** archives, but keep in mind that every archive contains *many* builds.
+
+*For compatibility*, a **.tar.gz** archive is provided for HEAD. It is accessible here: https://whateverable.6lang.org/HEAD.tar.gz (but note that any other request for a **.tar.gz** will fail).
+```bash
+tar -x --absolute-names -f "$PATH-TO-ARCHIVE"
+```
 
 ## Bot usage examples
 
