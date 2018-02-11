@@ -18,9 +18,9 @@ Help pages:
 * [[Releasable]]
 * [[Nativecallable]]
 * [[Squashable]]
-* [[Reportable]]
-* [[Notable]]
-* [[Shareable]]
+* [[Reportable]] 🆕
+* [[Notable]] 🆕🆕
+* [[Shareable]] 🆕🆕
 
 See also [latest gists](https://gist.github.com/Whateverable). A lot of usage examples can be found there.
 
