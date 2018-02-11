@@ -15,11 +15,10 @@
 ### [[Quotable]]
 ### [[Releasable]]
 ### [[Reportable]]
-### [[Statisfiable]]
-### [[Squashable]]
-### [[Unicodable]]
 ### [[Shareable]]
-
+### [[Squashable]]
+### [[Statisfiable]]
+### [[Unicodable]]
 
 ## For Maintainers
 ### [[Installation]]
