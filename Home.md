@@ -28,6 +28,7 @@ See also [latest gists](https://gist.github.com/Whateverable). A lot of usage ex
 * [[Sandboxable]]
 * [[Guessable]]
 * [[REPLable]]
+* [[Unbelievable]]
 
 ⚰️ Removed bots:
 * [[Tangible]]
