@@ -26,7 +26,7 @@ See also [latest gists](https://gist.github.com/Whateverable). A lot of usage ex
 
 💡 Ideas for new bots:
 * [[Sandboxable]]
-* [[Guessable]]
+* [Guessable](https://github.com/perl6/whateverable/issues/255)
 * [[REPLable]]
 * [[Unbelievable]]
 
