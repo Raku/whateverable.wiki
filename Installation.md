@@ -1,7 +1,7 @@
 ## Clone the repo
 Get the source code:
 ```bash
-git clone https://github.com/perl6/whateverable.git
+git clone --recurse-submodules https://github.com/perl6/whateverable.git
 cd whateverable
 ```
 
