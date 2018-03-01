@@ -1,6 +1,7 @@
 ## General Info
 ### [[Home]]
 ### [[Channels]]
+### [[Installation]]
 
 ## Bots
 ### [[Benchable]]
@@ -21,6 +22,6 @@
 ### [[Unicodable]]
 
 ## For Maintainers
-### [[Installation]]
+### [[Installation (for mainteiners)]]
 ### [[Testing]]
 ### [[Adding New Features]]
