@@ -19,6 +19,11 @@ rakudobrew rehash
 
 For [[Nativecallable]] you will need ``castxml`` debian package or its equivalent (``gccxml`` should also work fine).
 
+You will also need [`zstd`](https://github.com/facebook/zstd/) and [`lrzip`](https://github.com/ckolivas/lrzip). On Debian you can install these using this command:
+```bash
+sudo apt install zstd lrzip
+```
+
 ## Debugging
 To run a bot, use ``sake debug:botname`` command. For example:
 
