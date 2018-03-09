@@ -12,7 +12,7 @@ You can find some extra examples in tests: [[notable.t|https://github.com/perl6/
 > \<notable6\>: AlexDaniel, Noted!
 
 You can also use `weekly:` shortcut:
-> \<AlexDaniel\> weekly: This week we closed 100 tickets!<br>
+> \<AlexDaniel\> weekly: This week we closed 1000 tickets!<br>
 > \<notable6\>: AlexDaniel, Noted!
 
 ### Viewing
