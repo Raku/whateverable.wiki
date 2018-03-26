@@ -4,8 +4,9 @@ This is an IRC bot for checking that important things are operating correctly (w
 
 ## Usage examples
 
-### Basics
 There is only one command `check` (although the bot will accept other reasonable alternatives like `test`, `status`, `info`, …):
+
+Example:
 
 > <AlexDaniel> undersightable6: check<br>
 > <undersightable6> AlexDaniel, OK! Working on it…<br>
