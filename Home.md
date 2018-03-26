@@ -21,6 +21,7 @@ Help pages:
 * [[Reportable]] 🆕
 * [[Notable]] 🆕🆕
 * [[Shareable]] 🆕🆕
+* [[Undersightable]] 🆕🆕🆕
 
 See also [latest gists](https://gist.github.com/Whateverable). A lot of usage examples can be found there.
 
