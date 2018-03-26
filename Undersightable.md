@@ -1,4 +1,4 @@
-This is an IRC bot for checking if important things are operating correctly (websites are up, bots are online, released tarballs are correct, etc.). It can be addressed by its full name ('undersightable6').
+This is an IRC bot for checking that important things are operating correctly (websites are up, bots are online, released tarballs are correct, etc.). It can be addressed by its full name ('undersightable6').
 
 ~You can find some extra examples in tests: [[undersightable.t|https://github.com/perl6/whateverable/blob/master/t/undersightable.t]]~
 
