@@ -8,6 +8,6 @@ There is only one command `check` (although the bot will accept other reasonable
 
 Example:
 
-> <AlexDaniel> undersightable6: check<br>
-> <undersightable6> AlexDaniel, OK! Working on it…<br>
-> <undersightable6> AlexDaniel, 0 errors, 8 warnings: https://gist.github.com/6abf1cbf1f77a6ec617f3303a34ea410
+> \<AlexDaniel\> undersightable6: check<br>
+> \<undersightable6\> AlexDaniel, OK! Working on it…<br>
+> \<undersightable6\> AlexDaniel, 0 errors, 8 warnings: https://gist.github.com/6abf1cbf1f77a6ec617f3303a34ea410
