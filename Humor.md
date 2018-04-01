@@ -13,7 +13,7 @@ This page is dedicated to gather interesting and funny moments related to the bo
 ## Bot attack
 [IRC log](https://irclog.perlgeek.de/perl6/2018-03-30#i_15986523)
 > \<Bowlslaw\> does perl have a 'flag' reading function, like opt()? so if i call my script with a cmd line argument and a flag?<br>
-> \<yoleaux\> 29 Mar 2018 23:03Z <Zoffix> Bowlslaw: well, first `$dbh.prepare("select price from $table")` is an unsafe statement. You need to quote $table properly. I don't use DBIish, but there should be some method to quote stuff (placeholders might work too). As for the sum, `my $total = $sth.allrows».head.sum`<br>
+> \<yoleaux\> 29 Mar 2018 23:03Z \<Zoffix\> Bowlslaw: well, first `$dbh.prepare("select price from $table")` is an unsafe statement. You need to quote $table properly. I don't use DBIish, but there should be some method to quote stuff (placeholders might work too). As for the sum, `my $total = $sth.allrows».head.sum`<br>
 > \<Bowlslaw\> ???<br>
 > \<evalable6> Bowlslaw, rakudo-moar 20495f097: OUTPUT: «Stub code executed␤  in block <unit> at /tmp/o68Dey4P6L line 1␤»<br>
 > \<Bowlslaw\> ahh what's happening<br>
