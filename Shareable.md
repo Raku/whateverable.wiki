@@ -33,7 +33,7 @@ tar -x --absolute-names -f "$PATH-TO-ARCHIVE"
 > \<shareable6\> AlexDaniel, https://whateverable.6lang.org/2015.12
 
 ## MoarVM builds and other things
-MoarVM builds are also available. Then link will look like this:
+MoarVM builds are also available. Link will look like this:
 * https://whateverable.6lang.org/HEAD?type=moarvm
 
 Also, if you want to specify the architecture, use this full syntax:
