@@ -17,3 +17,10 @@ This page is dedicated to gather interesting and funny moments related to the bo
 > \<Bowlslaw\> ???<br>
 > \<evalable6> Bowlslaw, rakudo-moar 20495f097: OUTPUT: «Stub code executed␤  in block <unit> at /tmp/o68Dey4P6L line 1␤»<br>
 > \<Bowlslaw\> ahh what's happening<br>
+
+## Try this
+[IRC log](https://irclog.perlgeek.de/perl6/2018-04-19#i_16064989)
+> \<AlexDaniel\> `try this: my $p = Proc::Async.new: ‘less’, :w; start { sleep 2; await $p.put: ‘hello world’; $p.close-stdin }; react { whenever $p.start { say ‘pager closed’ } }`<br>
+> \<evalable6\> AlexDaniel, rakudo-moar 9e6ae276a: OUTPUT: «hello world␤pager closed␤»<br>
+> \<AlexDaniel\> oh lol evalable6<br>
+> \<AlexDaniel\> I added “try this:” on purpose thinking it will not compile :D
