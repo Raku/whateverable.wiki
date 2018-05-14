@@ -7,6 +7,12 @@ git clone --recurse-submodules git@github.com:perl6/whateverable.git
 cd whateverable
 ```
 
+If you already cloned the repo without submodules and want to clone them
+later, run this in whateverable root:
+```bash
+git submodule update --init --recursive
+```
+
 ## Dependencies
 Use `zef` to install dependencies:
 ```bash
