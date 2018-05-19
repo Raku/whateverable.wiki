@@ -24,3 +24,14 @@ This page is dedicated to gather interesting and funny moments related to the bo
 > \<evalable6\> AlexDaniel, rakudo-moar 9e6ae276a: OUTPUT: «hello world␤pager closed␤»<br>
 > \<AlexDaniel\> oh lol evalable6<br>
 > \<AlexDaniel\> I added “try this:” on purpose thinking it will not compile :D
+
+## hi
+
+> \<yy6p6\> hi<br>
+> \<yy6p6\> how can I generate an executable for a file?<br>
+> \<yy6p6\> I want a jar<br>
+> \<yy6p6\> I use<br>
+> \<yy6p6\> `./perl6-j --target=jar --output="hello.jar" hello.p6`<br>
+> \<yy6p6\> in hello.p6 i have<br>
+> \<yy6p6\> `sub MAIN(){ 	say "hi"; }`<br>
+> \<evalable6\> yy6p6, rakudo-moar ec0422e75: OUTPUT: «hi␤»<br>
