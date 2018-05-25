@@ -35,3 +35,8 @@ This page is dedicated to gather interesting and funny moments related to the bo
 > \<yy6p6\> in hello.p6 i have<br>
 > \<yy6p6\> `sub MAIN(){ 	say "hi"; }`<br>
 > \<evalable6\> yy6p6, rakudo-moar ec0422e75: OUTPUT: «hi␤»<br>
+
+## Noted!
+
+> \<mst\> note: this channel was accessible only to diakopter so I've stolen ownership of it and given Zoffix and jnthn basic chanserv permissions<br>
+> \<notable6\> mst, Noted!
