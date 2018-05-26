@@ -40,3 +40,8 @@ This page is dedicated to gather interesting and funny moments related to the bo
 
 > \<mst\> note: this channel was accessible only to diakopter so I've stolen ownership of it and given Zoffix and jnthn basic chanserv permissions<br>
 > \<notable6\> mst, Noted!
+
+## sleep &
+> \<jnthn\> ```sleep &```<br>
+> \<evalable6\> jnthn, rakudo-moar 847d3d60b: OUTPUT: «```Use of uninitialized value of type Callable in numeric context␤  in block <unit> at /tmp/I…```»<br>
+> \<evalable6\> jnthn, Full output: https://gist.github.com/28764fb6d98cc9d1e059e2d7205ac3b5
