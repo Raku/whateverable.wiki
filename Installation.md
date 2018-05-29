@@ -36,3 +36,5 @@ To run a bot, use ``sake debug:botname`` command. For example:
 ```bash
 sake debug:unicodable
 ```
+
+The bot should start and join [#whateverable channel on freenode](https://webchat.freenode.net/?channels=#whateverable).
