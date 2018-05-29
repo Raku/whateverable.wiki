@@ -1,3 +1,5 @@
+**⚠ This page is mostly no longer relevant ⚠**
+
 # Access to the server
 It is really hard to work on these bots if you do not have a couple of thousands of rakudo builds (these are very desirable to see that the bots are functioning properly). It is highly unlikely that you want to build rakudo in these amounts on your local computer, so please just contact ``AlexDaniel`` or ``MasterDuke`` on freenode. They will give you ssh access to the server.
 
