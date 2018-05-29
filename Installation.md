@@ -37,4 +37,4 @@ To run a bot, use ``sake debug:botname`` command. For example:
 sake debug:unicodable
 ```
 
-The bot should start and join [#whateverable channel on freenode](https://webchat.freenode.net/?channels=#whateverable).
+The bot should start and join [#whateverable channel on freenode](https://webchat.freenode.net/?channels=#whateverable). It will have its normal nickname with “test” appended to it (e.g. “bisectable6test”). When running commands, make sure that you're talking to your debug instance of a bot (and not the main one).
