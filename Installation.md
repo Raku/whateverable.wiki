@@ -38,3 +38,22 @@ sake debug:unicodable
 ```
 
 The bot should start and join [#whateverable channel on freenode](https://webchat.freenode.net/?channels=#whateverable). It will have its normal nickname with “test” appended to it (e.g. “bisectable6test”). When running commands, make sure that you're talking to your debug instance of a bot (and not the main one).
+
+## Running tests and using rakudo builds **⚠**
+
+**⚠ Note: You may see some issues when running tests using Rakudo 2018.04 (including Rakudo Star) and Rakudo 2018.05. One possible workaround is to downgrade to 2018.03 or earlier, or to use the latest dev build. ⚠**
+
+If you want to run tests, just run the appropriate test file from the root whateverable directory. Like this:
+
+```bash
+perl6 t/unicodable.t
+```
+
+Keep in mind that most bots need a bunch of rakudo builds in order to work properly. Here are some possible approaches:
+
+1. If you're using linux on amd64 architecture, then by default bots will attempt to pull builds from the main whateverable server. This way you won't need to build over 15000 rakudo builds, but at the same time any bot will work up to its full potential. Also, [most tests](https://github.com/perl6/whateverable/issues/122) are guaranteed to work. This is the best option. 👍
+2. If you are not using linux on amd64, then you may consider trying a virtual machine. The convenience will probably outweigh the effort for setting it up.
+3. If you don't want or can't run linux on amd64, it's OK, a lot of features that don't require rakudo builds will work just fine (e.g. [[Unicodable]] works almost fully, but a few of its tests will not pass). That is, most likely you'll be able to work on many tickets anyway.
+4. We provide ssh access to the server for those who want to work on the bots, so feel free to contact us on #whateverable.
+5. You can also try creating just enough rakudo builds in order to test your changes. See [build.p6](https://github.com/perl6/whateverable/blob/master/bin/build.p6).
+6. If everything fails, just come to #whateverable and talk to a human, we will figure something out.
