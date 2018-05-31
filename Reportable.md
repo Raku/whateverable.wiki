@@ -30,3 +30,22 @@ These are not implemented yet:
 
 Notes:
 `2017-10-29T11:13:12Z` is the first snapshot that contains real data from GitHub. Previous snapshots include fake GitHub data that was extrapolated back from it.
+
+
+### Running the bot locally
+
+Generally, the reportable should functional as long as you have at least two snapshots. You can run the bot and let it generate them (will take a few hours for it to trigger at the right time), or you can just grab these:
+
+* [2018-01-01T00:00:00Z.tar.gz](https://github.com/perl6/whateverable/files/2058719/2018-01-01T00.00.00Z.tar.gz)
+* [2018-04-01T00:00:00Z.tar.gz](https://github.com/perl6/whateverable/files/2058717/2018-04-01T00.00.00Z.tar.gz)
+
+Put these archives into `whateverable/data/reportable` directory (where `whateverable/` is project root), and extract them like this:
+```bash
+tar -xvzf ./2018-01-01T00\:00\:00Z.tar.gz
+tar -xvzf ./2018-04-01T00\:00\:00Z.tar.gz
+```
+
+Then the bot should be able to generate the report:
+> \<AlexDaniel\> reportable6test: 2018-01-01T00:00:00Z 2018-04-01T00:00:00Z<br>
+> \<reportable6test\> AlexDaniel, OK, working on it! This may take up to 40 seconds<br>
+> \<reportable6test\> AlexDaniel, https://gist.github.com/cb0e4bba3e9c6549f4c414be4841d13b
