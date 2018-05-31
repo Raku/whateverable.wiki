@@ -41,8 +41,6 @@ The bot should start and join [#whateverable channel on freenode](https://webcha
 
 ## Running tests and using rakudo builds **⚠**
 
-**⚠ Note: You may see some issues when running tests using Rakudo 2018.04 (including Rakudo Star) and Rakudo 2018.05. One possible workaround is to downgrade to 2018.03 or earlier, or to use the latest dev build. ⚠**
-
 If you want to run tests, just run the appropriate test file from the root whateverable directory. Like this:
 
 ```bash
