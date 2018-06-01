@@ -67,3 +67,5 @@ Keep in mind that most bots need a bunch of rakudo builds in order to work prope
 4. We provide ssh access to the server for those who want to work on the bots, so feel free to contact us on #whateverable.
 5. You can also try creating just enough rakudo builds in order to test your changes. See [build.p6](https://github.com/perl6/whateverable/blob/master/bin/build.p6).
 6. If everything fails, just come to #whateverable and talk to a human, we will figure something out.
+
+Unless really needed, try not to run all of the tests in bulk. First of all, it will take a lot of time. Secondly, some test files are [known not to work locally](https://github.com/perl6/whateverable/issues/122).
