@@ -43,7 +43,7 @@ The bot should start and join [#whateverable channel on freenode](https://webcha
 
 Anytime the answer of a bot does not fit into a single IRC message, a gist will be uploaded. Recently anonymous gists were [disabled on GitHub](https://github.com/perl6/whateverable/issues/122#issuecomment-377905033), meaning that now you have to create an access token for uploads to work.
 
-To do that, copy `config-default.json` file to `config.json`. Now you can fill in `config.json` with things that you need. In this case we'll need to fill `login` and `access_token` in `github` section. Your login is just your github login, and for the access token go to [Personal access tokens](https://github.com/settings/tokens) and click `Generate new token`. The only checkbox you have to tick is `gist` (`Create gists`). After that bots should be able to upload gists.
+To do that, copy `config-default.json` file to `config.json`. Now you can fill in `config.json` with things that you need. In this case we'll need to fill `login` and `access_token` in `github` section. Your login is just your github login, and for the access token go to [Personal access tokens](https://github.com/settings/tokens) and click `Generate new token`. The only checkbox you have to tick is `gist` (`Create gists`). Copy the generated access token to `config.json` and after that bots should be able to upload gists.
 
 ## Running tests and using rakudo builds **⚠**
 
