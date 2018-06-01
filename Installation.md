@@ -39,6 +39,12 @@ sake debug:unicodable
 
 The bot should start and join [#whateverable channel on freenode](https://webchat.freenode.net/?channels=#whateverable). It will have its normal nickname with “test” appended to it (e.g. “bisectable6test”). When running commands, make sure that you're talking to your debug instance of a bot (and not the main one).
 
+## Using github gists **⚠**
+
+Any time the answer of a bot does not fit into a single IRC message, a gist will be uploaded. Recently anonymous gists were [disabled on GitHub](https://github.com/perl6/whateverable/issues/122#issuecomment-377905033), meaning that now you have to create an access token in order to make uploads work.
+
+To do that, copy `config-default.json` file to `config.json`. Now you can fill in `config.json` with things that you need. In this case we'll need to fill `login` and `access_token` in `github` section. Your login is just your github login, and for the access token go to [Personal access tokens](https://github.com/settings/tokens) and click `Generate new token`. The only checkbox you have to tick is `gist` (`Create gists`). After that bots should be able to upload gists.
+
 ## Running tests and using rakudo builds **⚠**
 
 If you want to run tests, just run the appropriate test file from the root whateverable directory. Like this:
