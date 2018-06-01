@@ -18,6 +18,12 @@ Use `zef` to install dependencies:
 ```bash
 zef install --deps-only .
 ```
+
+If you get any failures in the installed modules, either investigate what makes them fail, or temporarily install them with `--force`:
+```bash
+zef install --force --deps-only .
+```
+
 If you are using `rakudobrew`, you will need to run ``rehash`` command to make `sake` available.
 ```bash
 rakudobrew rehash
