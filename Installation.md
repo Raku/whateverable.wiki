@@ -35,6 +35,7 @@ You will also need [`zstd`](https://github.com/facebook/zstd/) and [`lrzip`](htt
 ```bash
 sudo apt install zstd lrzip
 ```
+`zstd` might not be available for your distribution (notably, Ubuntu 14.04). [Download and compile from source](https://github.com/facebook/zstd) in that case.
 
 ## Debugging
 To run a bot, use ``sake debug:botname`` command. For example:
