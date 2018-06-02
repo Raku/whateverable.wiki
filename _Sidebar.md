@@ -23,6 +23,6 @@
 ### [[Unicodable]]
 
 ## For Maintainers
-### [[Installation (for mainteiners)]]
+### [[Installation (for maintainers)]]
 ### [[Testing]]
 ### [[Adding New Features]]
