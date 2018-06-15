@@ -45,3 +45,17 @@ This page is dedicated to gather interesting and funny moments related to the bo
 > \<jnthn\> ```sleep &```<br>
 > \<evalable6\> jnthn, rakudo-moar 847d3d60b: OUTPUT: «```Use of uninitialized value of type Callable in numeric context␤  in block <unit> at /tmp/I…```»<br>
 > \<evalable6\> jnthn, Full output: https://gist.github.com/28764fb6d98cc9d1e059e2d7205ac3b5
+
+## Calm down
+[IRC log](http://colabti.org/irclogger/irclogger_log/perl6?date=2018-06-15#l309)
+> *** squashable6 has quit: Remote host closed the connection<br>
+> \<jmerelo\> Well, and Squashable just bailed out on us...<br>
+> *** squashable6 has joined channel #perl6<br>
+> \<AlexDaniel\> squashable6: when will you stop doing that?<br>
+> \<squashable6\> AlexDaniel, I cannot recognize this command. See wiki for some examples: https://github.com/perl6/whateverable/wiki/Squashable<br>
+> \<AlexDaniel\> squashable6: when?<br>
+> \<squashable6\> AlexDaniel, I cannot recognize this command. See wiki for some examples: https://github.com/perl6/whateverable/wiki/Squashable<br>
+> \<AlexDaniel\> WHEN<br>
+> \<AlexDaniel\> squashable6: when<br>
+> \<squashable6\> AlexDaniel, Next SQUASHathon in 20 days and ≈23 hours (2018-07-07 UTC-12⌁UTC+14). See https://github.com/rakudo/rakudo/wiki/Monthly-Bug-Squash-Day<br>
+> \<AlexDaniel\> :S<br>
