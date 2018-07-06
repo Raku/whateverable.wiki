@@ -62,9 +62,9 @@ This page is dedicated to gather interesting and funny moments related to the bo
 
 ## ALRIGHT, LET'S DO IT!!!
 [IRC log](http://colabti.org/irclogger/irclogger_log/perl6?date=2018-07-06#l617)
-<squashable6> 🍕🍕🍕  First contribution by jkramer++! ♥
-<synopsebot> RAKUDO#1906 [open]: https://github.com/rakudo/rakudo/issues/1906 [RFC][docs needed][easy to resolve][good first issue][testneeded] [RESOLVED; NEED TEST] &prompt should pass stuff through `val`
-<Juerd> raschipi: Nah, I just needed to apt-get install fonts-symbola
-<jkramer> squashable6: Lies! I contributed plenty of (tiny) doc fixes
-<squashable6> jkramer, ALRIGHT, LET'S DO IT!!!
-<jkramer> :D
+> \<squashable6\> 🍕🍕🍕  First contribution by jkramer++! ♥<br>
+> \<synopsebot\> RAKUDO#1906 [open]: https://github.com/rakudo/rakudo/issues/1906 [RFC][docs needed][easy to resolve][good first issue][testneeded] [RESOLVED; NEED TEST] &prompt should pass stuff through `val`<br>
+> \<Juerd\> raschipi: Nah, I just needed to apt-get install fonts-symbola<br>
+> \<jkramer\> squashable6: Lies! I contributed plenty of (tiny) doc fixes<br>
+> \<squashable6\> jkramer, ALRIGHT, LET'S DO IT!!!<br>
+> \<jkramer\> :D<br>
