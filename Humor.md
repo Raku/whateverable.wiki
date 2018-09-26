@@ -66,3 +66,14 @@ This page is dedicated to gather interesting and funny moments related to the bo
 > \<jkramer\> squashable6: Lies! I contributed plenty of (tiny) doc fixes<br>
 > \<squashable6\> jkramer, ALRIGHT, LET'S DO IT!!!<br>
 > \<jkramer\> :D<br>
+
+## Please note
+> \<samcv\> notable6: https://cry.nu/perl6/adding-and-improving-file-encoding-support-in-moarvm/<br>
+> \<notable6\> samcv, I cannot recognize this command. See wiki for some examples: https://github.com/perl6/whateverable/wiki/Notable<br>
+> \<samcv\> notable6: please note https://cry.nu/perl6/adding-and-improving-file-encoding-support-in-moarvm/<br>
+> \<notable6\> samcv, Noted!<br>
+>
+> \<AlexDaniel\> weekly: https://cry.nu/perl6/adding-and-improving-file-encoding-support-in-moarvm/<br>
+> \<notable6\> AlexDaniel, Noted!<br>
+> \<AlexDaniel\> notable6: reset please<br>
+> \<notable6\> AlexDaniel, Moved existing notes to “please_2018-09-26T21:53:16Z”<br>
