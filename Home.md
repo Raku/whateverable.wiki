@@ -12,7 +12,7 @@ each commit.
 
 Help pages:
 * [[Bisectable]] – find out when regression happened
-* [[Committable]] – run code on many rakudo commits
+* [[Committable]] – run code on many rakudo revisions
 * [[Benchable]] – benchmark some code
 * [[Evalable]] – run code on HEAD
 * [[Statisfiable]] – see some stats
