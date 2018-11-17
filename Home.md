@@ -11,23 +11,23 @@ each commit.
 [issues marked as low-hanging fruit](https://github.com/perl6/whateverable/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22)**.
 
 Help pages:
-* [[Bisectable]]
-* [[Committable]]
-* [[Benchable]]
-* [[Evalable]]
-* [[Statisfiable]]
-* [[Unicodable]]
-* [[Bloatable]]
-* [[Quotable]]
-* [[Greppable]]
-* [[Coverable]]
-* [[Releasable]]
-* [[Nativecallable]]
-* [[Squashable]]
-* [[Reportable]] 🆕
-* [[Notable]] 🆕🆕
-* [[Shareable]] 🆕🆕
-* [[Undersightable]] 🆕🆕🆕
+* [[Bisectable]] – find out when regression happened
+* [[Committable]] – execute code on many rakudo commits
+* [[Benchable]] – benchmark some code
+* [[Evalable]] – run code on HEAD
+* [[Statisfiable]] – see some stats
+* [[Unicodable]] – query unicode database
+* [[Bloatable]] – size profiler for moarvm
+* [[Quotable]] – grep IRC history
+* [[Greppable]] – grep module ecosystem
+* [[Coverable]] – get a coverage report of the Rakudo (and NQP) source lines that were hit
+* [[Releasable]] – see info about the next Rakudo release
+* [[Nativecallable]] – generate Perl 6 NativeCall code from C definitions
+* [[Squashable]] – get info about [squashathons](https://github.com/rakudo/rakudo/wiki/Monthly-Bug-Squash-Day)
+* [[Reportable]] 🆕 – see which tickets were updated/resolved
+* [[Notable]] 🆕🆕 – note interesting things (for p6weekly)
+* [[Shareable]] 🆕🆕 – get prebuilt rakudo archives
+* [[Undersightable]] 🆕🆕🆕 – test external resources
 
 See also [latest gists](https://gist.github.com/Whateverable). A lot of usage examples can be found there.
 
