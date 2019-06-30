@@ -1,6 +1,6 @@
 ## Data
 
-All data files are available here: https://github.com/perl6/whateverable-data
+Most data files are available here: https://github.com/perl6/whateverable-data
 
 Just clone that repository into the `data/` folder if you want to run the bots with the existing data.
 
