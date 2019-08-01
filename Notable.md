@@ -27,5 +27,5 @@ You can also use `weekly:` shortcut:
 > \<notable6\> AlexDaniel, 1 note: 2018-02-07T02:10:07Z \<AlexDaniel\>: Rakudo is now 100x faster!
 
 ### Adding a new topic
-> \<AlexDaniel\> notable6: new-topic CLA
+> \<AlexDaniel\> notable6: new-topic CLA<br>
 > \<notable6\> AlexDaniel, New topic added (“CLA”)
