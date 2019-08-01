@@ -5,11 +5,11 @@ You can find some extra examples in tests: [[notable.t|https://github.com/perl6/
 ## Usage examples
 
 ### Noting
-> \<AlexDaniel\> note: release This release is going to be awesome!<br>
-> \<notable6\>: AlexDaniel, Noted!
+> \<AlexDaniel\> notable6: weekly This release is going to be awesome!<br>
+> \<notable6\>: AlexDaniel, Noted! (weekly)
 
-> \<AlexDaniel\> note: weekly Rakudo is now 100x faster!<br>
-> \<notable6\>: AlexDaniel, Noted!
+> \<AlexDaniel\> notable6: Rakudo is now 100x faster!<br>
+> \<notable6\>: AlexDaniel, Noted! (weekly)
 
 You can also use `weekly:` shortcut:
 > \<AlexDaniel\> weekly: This week we closed 1000 tickets!<br>
@@ -25,3 +25,7 @@ You can also use `weekly:` shortcut:
 
 > \<AlexDaniel\> notable6: weekly_2018-02-07T02:09:59Z<br>
 > \<notable6\> AlexDaniel, 1 note: 2018-02-07T02:10:07Z \<AlexDaniel\>: Rakudo is now 100x faster!
+
+### Adding a new topic
+> \<AlexDaniel\> notable6: new-topic CLA
+> \<notable6\> AlexDaniel, New topic added (“CLA”)
