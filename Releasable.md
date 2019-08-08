@@ -12,7 +12,7 @@ If you don't want to commit the changelog yet, just upload it somewhere and give
 
 Note that the bot accepts various commands (``status``, ``changelog``, ``when``, ``next``, …), but they perform exactly the same.
 
-You can find some extra examples in tests: [[releasable.t|https://github.com/perl6/whateverable/blob/master/t/releasable.t]]
+You can find some extra examples in tests: [[releasable.t|https://github.com/perl6/whateverable/blob/master/xt/releasable.t]]
 
 ## Usage examples
 
