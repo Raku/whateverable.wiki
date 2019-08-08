@@ -2,7 +2,7 @@ This is an IRC bot for searching messages in the IRC log. It can be addressed by
 
 These channels are searched: ``#perl6-dev``, ``#perl6``, ``#p6dev``, ``#moarvm``.
 
-You can find some extra examples in tests: [[quotable.t|https://github.com/perl6/whateverable/blob/master/t/quotable.t]]
+You can find some extra examples in tests: [[quotable.t|https://github.com/perl6/whateverable/blob/master/xt/quotable.t]]
 
 ## Usage examples
 Just pass a regex and it will try to match every message against it. Please note that there are **over 5 million messages**, so try to keep your regex relatively simple. Normally, it will take up to 3 minutes to finish the search.
