@@ -1,6 +1,6 @@
 This is an IRC bot for getting interested information about unicode characters. It can be addressed by its full name ('unicodable6') or its short name ('u').
 
-You can find some extra examples in tests: [[unicodable.t|https://github.com/perl6/whateverable/blob/master/t/unicodable.t]]
+You can find some extra examples in tests: [[unicodable.t|https://github.com/perl6/whateverable/blob/master/xt/unicodable.t]]
 
 ## Usage examples
 ### Find characters by name or general property
