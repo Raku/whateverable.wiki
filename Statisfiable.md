@@ -1,6 +1,6 @@
 This is an IRC bot that can gather stats across rakudo builds. It can be addressed by its full name ('statisfiable6') or its short name ('stat'). For most commands it will reply with a gist that has a graph and the raw data. Note that stats are cached, but it takes some time for it to generate the graph, so be patient.
 
-You can find some extra examples in tests: [[statisfiable.t|https://github.com/perl6/whateverable/blob/master/t/statisfiable.t]]
+You can find some extra examples in tests: [[statisfiable.t|https://github.com/perl6/whateverable/blob/master/xt/statisfiable.t]]
 
 ## Usage examples
 
