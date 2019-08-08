@@ -2,7 +2,7 @@ This is an IRC bot for creating a coverage report of the Rakudo (and NQP) source
 
 The output will be a table where the first column is links to the file/line(s) covered and the second is the code from that file/line(s).
 
-You can find some extra examples in tests: [[coverable.t|https://github.com/perl6/whateverable/blob/master/t/coverable.t]]
+You can find some extra examples in tests: [[coverable.t|https://github.com/perl6/whateverable/blob/master/xt/coverable.t]]
 
 **⚠ Please note that the ``grep=`` option takes a perl*5* regex, not something else.**
 
