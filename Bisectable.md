@@ -2,7 +2,7 @@ This bot is meant to help you find *when* something got broken. If you want to k
 
 Defaults to ``old=2015.12`` and ``new=HEAD``. Note that there are builds available up to ``2014.01``, so you have to use ``old=2014.01`` if you really want to go that far.
 
-You can find some extra examples in tests: [[bisectable.t|https://github.com/perl6/whateverable/blob/master/t/bisectable.t]]
+You can find some extra examples in tests: [[bisectable.t|https://github.com/perl6/whateverable/blob/master/xt/bisectable.t]]
 
 **⚠ Before trying to bisect, it is recommended that you use [[Committable]] (e.g. `6c: say rand` to run on all v6.c-supporting releases or `all: say rand` to try even older commits). This will give you a better understanding of the situation and thus you'll be able to bisect exactly what you need (by supplying custom `old=` and `new=` values).**
 
