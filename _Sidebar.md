@@ -19,6 +19,7 @@
 ### [[Shareable]]
 ### [[Squashable]]
 ### [[Statisfiable]]
+### [[Tellable]]
 ### [[Undersightable]]
 ### [[Unicodable]]
 
