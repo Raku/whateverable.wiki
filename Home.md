@@ -28,7 +28,7 @@ Help pages:
 * [[Notable]] – note interesting things (for p6weekly)
 * [[Shareable]] – get prebuilt rakudo archives
 * [[Undersightable]] – test external resources
-* [[Tellable]] 🆕🆕🆕 – test external resources
+* [[Tellable]] 🆕🆕🆕 – pass messages to users who are currently offline
 
 See also [latest gists](https://gist.github.com/Whateverable). A lot of usage examples can be found there.
 
