@@ -24,10 +24,11 @@ Help pages:
 * [[Releasable]] – see info about the next Rakudo release
 * [[Nativecallable]] – generate Perl 6 NativeCall code from C definitions
 * [[Squashable]] – get info about [squashathons](https://github.com/rakudo/rakudo/wiki/Monthly-Bug-Squash-Day)
-* [[Reportable]] 🆕 – see which tickets were updated/resolved
-* [[Notable]] 🆕🆕 – note interesting things (for p6weekly)
-* [[Shareable]] 🆕🆕 – get prebuilt rakudo archives
-* [[Undersightable]] 🆕🆕🆕 – test external resources
+* [[Reportable]] – see which tickets were updated/resolved
+* [[Notable]] – note interesting things (for p6weekly)
+* [[Shareable]] – get prebuilt rakudo archives
+* [[Undersightable]] – test external resources
+* [[Tellable]] 🆕🆕🆕 – test external resources
 
 See also [latest gists](https://gist.github.com/Whateverable). A lot of usage examples can be found there.
 
