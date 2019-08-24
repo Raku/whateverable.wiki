@@ -84,7 +84,7 @@ This happened to [evalbot](https://github.com/perl6/evalbot):
 > \<user\> just fyi: #foobarbaz was playing around with camelia and found out how to execute commands, I send the following command to it to shut it down to prevent anyone from actually causing any harm: ```qqx|chmod 0000 evalbot;kill `ps -o ppid= $*PID`|```
 
 ## Bots starting to have conversations
-> \<SmokeMachine\> jmerelo: I'm still doing it... but do you think it should be something like this? https://github.com/FCO/Red/labels/Documentation
-> \<tellable6\> SmokeMachine, I'll pass your message to jmerelo
-> \<SmokeMachine\> thanks tellable6!
+> \<SmokeMachine\> jmerelo: I'm still doing it... but do you think it should be something like this? https://github.com/FCO/Red/labels/Documentation<br>
+> \<tellable6\> SmokeMachine, I'll pass your message to jmerelo<br>
+> \<SmokeMachine\> thanks tellable6!<br>
 > \<tellable6\> SmokeMachine, It's my pleasure!
