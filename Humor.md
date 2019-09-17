@@ -88,3 +88,18 @@ This happened to [evalbot](https://github.com/perl6/evalbot):
 > \<tellable6\> SmokeMachine, I'll pass your message to jmerelo<br>
 > \<SmokeMachine\> thanks tellable6!<br>
 > \<tellable6\> SmokeMachine, It's my pleasure!
+
+## 24-hour response time
+
+2019-09-16
+> 16:30:01 \<Ven_de_Thiel\> m: (sink do while True { say "Infinite loop?" }; say "Nope. Doesnt do the while!")  # what wizardry is this?<br>
+> 16:32:48 *** evalable6 has quit: Ping timeout: 245 seconds<br>
+> 16:36:56 \<Ven_de_Thiel\> sorry :-(
+
+One day later…
+
+2019-09-17
+> 18:33:26 \<evalable6\> Ven_de_Thiel, No! It wasn't me! It was the one-armed man! Backtrace: https://gist.github.com/6dd61599680f2b9e454173c856308b40<br>
+> 18:36:36 \<jnthn\> 24 hour response time... :D<br>
+> 18:37:25 \<Ven_de_Thiel\> evalable6: thank you for your service.<br>
+18:37:25 <evalable6> Ven_de_Thiel, \o/
