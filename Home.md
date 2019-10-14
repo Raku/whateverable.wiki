@@ -22,7 +22,7 @@ Help pages:
 * [[Greppable]] – grep module ecosystem
 * [[Coverable]] – get a coverage report of the Rakudo (and NQP) source lines that were hit
 * [[Releasable]] – see info about the next Rakudo release
-* [[Nativecallable]] – generate Perl 6 NativeCall code from C definitions
+* [[Nativecallable]] – generate Raku NativeCall code from C definitions
 * [[Squashable]] – get info about [squashathons](https://github.com/rakudo/rakudo/wiki/Monthly-Bug-Squash-Day)
 * [[Reportable]] – see which tickets were updated/resolved
 * [[Notable]] – note interesting things (for p6weekly)
