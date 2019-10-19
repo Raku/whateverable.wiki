@@ -108,6 +108,6 @@ One day later…
 ## Bot or person?
 [log](https://colabti.org/irclogger/irclogger_log/raku?date=2019-10-19#l310)
 
-> \<haxmeister\> squashable6: a bot or person?
-> \<squashable6\> haxmeister, ALRIGHT, LET'S DO IT!!!
+> \<haxmeister\> squashable6: a bot or person?<br>
+> \<squashable6\> haxmeister, ALRIGHT, LET'S DO IT!!!<br>
 > \<haxmeister\> I C
