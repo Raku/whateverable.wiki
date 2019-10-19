@@ -102,4 +102,12 @@ One day later…
 > 18:33:26 \<evalable6\> Ven_de_Thiel, No! It wasn't me! It was the one-armed man! Backtrace: https://gist.github.com/6dd61599680f2b9e454173c856308b40<br>
 > 18:36:36 \<jnthn\> 24 hour response time... :D<br>
 > 18:37:25 \<Ven_de_Thiel\> evalable6: thank you for your service.<br>
-18:37:25 <evalable6> Ven_de_Thiel, \o/
+> 18:37:25 \<evalable6\> Ven_de_Thiel, \o/
+
+
+## Bot or person?
+[log](https://colabti.org/irclogger/irclogger_log/raku?date=2019-10-19#l310)
+
+> \<haxmeister\> squashable6: a bot or person?
+> \<squashable6\> haxmeister, ALRIGHT, LET'S DO IT!!!
+> \<haxmeister\> I C
