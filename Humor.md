@@ -111,3 +111,12 @@ One day later…
 > \<haxmeister\> squashable6: a bot or person?<br>
 > \<squashable6\> haxmeister, ALRIGHT, LET'S DO IT!!!<br>
 > \<haxmeister\> I C
+
+
+## You're welcome!
+Instead of doing the job, notable6 decided that somebody is trying to thank them:
+
+> \<AlexDaniel> weekly: Thanks to unclechu++ for a reminder, there's now a configured Matrix community for Raku: +raku:matrix.org . Feel free to join it (let AlexDaniel know if you need an invite)
+> \<notable6> AlexDaniel, You're welcome!
+
+https://github.com/perl6/whateverable/issues/371
