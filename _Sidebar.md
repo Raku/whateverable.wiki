@@ -3,7 +3,6 @@
 ### [[Channels]]
 ### [[Installation]]
 
-## Bots
 ### [[Benchable]]
 ### [[Bisectable]]
 ### [[Bloatable]]
@@ -11,6 +10,7 @@
 ### [[Coverable]]
 ### [[Evalable]]
 ### [[Greppable]]
+### [[Linkable]]
 ### [[Nativecallable]]
 ### [[Notable]]
 ### [[Quotable]]
@@ -23,7 +23,6 @@
 ### [[Tellable]]
 ### [[Undersightable]]
 ### [[Unicodable]]
-
 
 ## For Maintainers
 ### [[Installation (for maintainers)]]
