@@ -29,7 +29,8 @@ Help pages:
 * [[Shareable]] – get prebuilt rakudo archives
 * [[Undersightable]] – test external resources
 * [[Tellable]] – pass messages to users who are currently offline
-* [[Sourceable]] 🆕🆕🆕 – find code definitions in Rakudo's source code
+* [[Sourceable]] 🆕 – find code definitions in Rakudo's source code
+* [[Linkable]] 🆕🆕🆕 – turn things into links
 
 See also [latest gists](https://gist.github.com/Whateverable). A lot of usage examples can be found there.
 
