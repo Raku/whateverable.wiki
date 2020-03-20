@@ -1,1 +1,1 @@
-This is a bot for playing a game. What game? Nobody knows yet.
+This is a bot for playing a game. What game? Nobody knows yet. Try using the `help` command with `stayathome6` bot.
