@@ -120,3 +120,8 @@ Instead of doing the job, notable6 decided that somebody is trying to thank them
 > \<notable6> AlexDaniel, You're welcome!
 
 https://github.com/perl6/whateverable/issues/371
+
+## Numeric SHAs
+[log](https://colabti.org/irclogger/irclogger_log/moarvm?date=2020-03-24#l70)
+> \<MasterDuke\> from a profile of the no proto version: 5174 call frames were entered and exited by the profiled code. Inlining eliminated the need to create 10996665 call frames (that's 99.95%).<br>
+> \<linkable6\> (2017-08-06) https://github.com/rgmcrary/Train-Scheduler/commit/109966659e Finalize
