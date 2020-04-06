@@ -128,6 +128,6 @@ https://github.com/perl6/whateverable/issues/371
 
 ## Yeah, it is
 [log](https://colabti.org/irclogger/irclogger_log/raku?date=2020-04-06#l479)
-> \<MasterDuke\> is afff3b0b2ed78b2f146eca63f7e34d4472b3982e supposed to be the rakudo commit?
-> \<linkable6\> (2020-04-06) https://github.com/rakudo/rakudo/commit/afff3b0b2e Make sure die_on_fail shows correct env variable name
+> \<MasterDuke\> is afff3b0b2ed78b2f146eca63f7e34d4472b3982e supposed to be the rakudo commit?<br>
+> \<linkable6\> (2020-04-06) https://github.com/rakudo/rakudo/commit/afff3b0b2e Make sure die_on_fail shows correct env variable name<br>
 > \<MasterDuke\> heh, never mind, i was a couple commits behind
