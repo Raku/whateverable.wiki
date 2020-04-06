@@ -125,3 +125,9 @@ https://github.com/perl6/whateverable/issues/371
 [log](https://colabti.org/irclogger/irclogger_log/moarvm?date=2020-03-24#l70)
 > \<MasterDuke\> from a profile of the no proto version: 5174 call frames were entered and exited by the profiled code. Inlining eliminated the need to create 10996665 call frames (that's 99.95%).<br>
 > \<linkable6\> (2017-08-06) https://github.com/rgmcrary/Train-Scheduler/commit/109966659e Finalize
+
+## Yeah, it is
+[log](https://colabti.org/irclogger/irclogger_log/raku?date=2020-04-06#l479)
+> \<MasterDuke\> is afff3b0b2ed78b2f146eca63f7e34d4472b3982e supposed to be the rakudo commit?
+> \<linkable6\> (2020-04-06) https://github.com/rakudo/rakudo/commit/afff3b0b2e Make sure die_on_fail shows correct env variable name
+> \<MasterDuke\> heh, never mind, i was a couple commits behind
