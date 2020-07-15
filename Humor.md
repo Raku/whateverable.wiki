@@ -133,6 +133,7 @@ https://github.com/perl6/whateverable/issues/371
 > 01:04:49 \<MasterDuke\> heh, never mind, i was a couple commits behind
 
 ## ty
+[log](https://colabti.org/irclogger/irclogger_log/raku?date=2020-07-15#l318)
 
 > \<guifa2\> abraxxa: unfortunately for language detection it's only a semi-useful proxy, especially in some of the newer methods that try to nail things down over only a few words of text. Use one Japanese character in an emoticon and suddenly it assumses it's all in Japanese lol<br>
 > \<tellable6\> guifa2, I'll pass your message to abraxxa<br>
