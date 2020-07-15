@@ -131,3 +131,15 @@ https://github.com/perl6/whateverable/issues/371
 > 01:03:12 \<MasterDuke\> is afff3b0b2ed78b2f146eca63f7e34d4472b3982e supposed to be the rakudo commit?<br>
 > 01:03:13 \<linkable6\> (2020-04-06) https://github.com/rakudo/rakudo/commit/afff3b0b2e Make sure die_on_fail shows correct env variable name<br>
 > 01:04:49 \<MasterDuke\> heh, never mind, i was a couple commits behind
+
+## ty
+
+> \<guifa2\> abraxxa: unfortunately for language detection it's only a semi-useful proxy, especially in some of the newer methods that try to nail things down over only a few words of text. Use one Japanese character in an emoticon and suddenly it assumses it's all in Japanese lol<br>
+> \<tellable6\> guifa2, I'll pass your message to abraxxa<br>
+> \<guifa2\> tellable6: ty<br>
+> \<tellable6\> guifa2, I haven't seen ty around, did you mean tyil?<br>
+> \<guifa2\> ... lol<br>
+> \<AlexDaniel\> xD<br>
+> \<AlexDaniel\> I guess it's not smart enough<br>
+> \<AlexDaniel\> but thank you anyway, tellable6<br>
+> \<tellable6\> AlexDaniel, It's my pleasure!
