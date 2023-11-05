@@ -6,7 +6,7 @@ You can find some extra examples in tests: [[buildable.t|https://github.com/perl
 
 ### Basics
 ```
-<AlexDaniel> buildable6: exit 1 if (^∞).grep({ last })[5] // 0 == 4 # RT 128181
+<AlexDaniel> buildable6: status
 <buildable6> AlexDaniel, (⏳ Building…) 32606 rakudo-moar builds in 10450 archives (71.9 GB); 0 moarvm builds in 0 archives (0 GB)
 <buildable6> AlexDaniel, Done building!
 ```
