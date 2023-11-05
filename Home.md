@@ -29,8 +29,9 @@ Help pages:
 * [[Shareable]] – get prebuilt rakudo archives
 * [[Undersightable]] – test external resources
 * [[Tellable]] – pass messages to users who are currently offline
-* [[Sourceable]] 🆕 – find code definitions in Rakudo's source code
-* [[Linkable]] 🆕🆕🆕 – turn things into links
+* [[Sourceable]] – find code definitions in Rakudo's source code
+* [[Linkable]] 🆕 – turn things into links
+* [[Buildable]] 🆕🆕🆕 – build Rakudo and MoarVM and report the status
 
 See also [latest gists](https://gist.github.com/Whateverable). A lot of usage examples can be found there.
 
