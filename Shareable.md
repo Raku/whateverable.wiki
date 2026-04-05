@@ -1,6 +1,6 @@
 This is an IRC bot that makes rakudo builds produced by Whateverable publicly available. It can be addressed by its full name ('shareable6').
 
-~You can find some extra examples in tests: [[shareable.rakutest|https://github.com/perl6/whateverable/blob/master/xt/shareable.rakutest]]~
+~You can find some extra examples in tests: [[shareable.rakutest|https://github.com/perl6/whateverable/blob/main/xt/shareable.rakutest]]~
 
 ## ⚠ How to use these files
 Note that the build will be located in `/tmp/whateverable/rakudo-moar/SOME-SHA/`. Also, as of today these files are only useful for you if you're on linux x86_64.
