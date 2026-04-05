@@ -1,6 +1,6 @@
 This is an IRC bot for finding sub/method/code definitions in Rakudo's source code. It can be addressed by its full name ('sourcable6') or using the shortcut ('s:'). In most cases it will figure out automatically what you're looking for. It defaults to using HEAD but you can use it for almost any rakudo commit that is not too old.
 
-You can find some extra examples in tests: [[sourceable.rakutest|https://github.com/perl6/whateverable/blob/master/xt/sourceable.rakutest]]
+You can find some extra examples in tests: [[sourceable.rakutest|https://github.com/perl6/whateverable/blob/main/xt/sourceable.rakutest]]
 
 ## Usage examples
 
