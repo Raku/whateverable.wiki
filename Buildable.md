@@ -1,6 +1,6 @@
 This bot waits for new commits to Rakudo and MoarVM and runs the build process. This used to be just a cron job, but now it's a bot!
 
-You can find some extra examples in tests: [[buildable.rakutest|https://github.com/perl6/whateverable/blob/master/xt/buildable.rakutest]]
+You can find some extra examples in tests: [[buildable.rakutest|https://github.com/perl6/whateverable/blob/main/xt/buildable.rakutest]]
 
 ## Usage examples
 
