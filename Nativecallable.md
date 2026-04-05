@@ -2,7 +2,7 @@
 
 This is an IRC bot for generating Perl 6 NativeCall code from C definitions. It can be addressed by its full name ('nativecallable6') or its short name ('nativecall'). The bot is using [App::GPTrixie](https://github.com/Skarsnik/gptrixie) to do the conversion.
 
-You can find some extra examples in tests: [[nativecallable.rakutest|https://github.com/perl6/whateverable/blob/master/xt/nativecallable.rakutest]]
+You can find some extra examples in tests: [[nativecallable.rakutest|https://github.com/perl6/whateverable/blob/main/xt/nativecallable.rakutest]]
 
 ## Usage examples
 
