@@ -1,6 +1,6 @@
 This is an IRC bot for noting things. It can be addressed by its full name ('notable6') or its short name ('note'). There is also a “weekly:” shortcut.
 
-You can find some extra examples in tests: [[notable.rakutest|https://github.com/perl6/whateverable/blob/master/xt/notable.rakutest]]
+You can find some extra examples in tests: [[notable.rakutest|https://github.com/perl6/whateverable/blob/main/xt/notable.rakutest]]
 
 ## Usage examples
 
