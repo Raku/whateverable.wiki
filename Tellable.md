@@ -1,6 +1,6 @@
 This is an IRC bot for passing messages to users who are currently offline. You can also use it to see when was the last time somebody talked.
 
-You can find some extra examples in tests: [[tellable.rakutest|https://github.com/perl6/whateverable/blob/master/xt/tellable.rakutest]]
+You can find some extra examples in tests: [[tellable.rakutest|https://github.com/perl6/whateverable/blob/main/xt/tellable.rakutest]]
 
 ## Usage examples
 
