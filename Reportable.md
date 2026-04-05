@@ -1,6 +1,6 @@
 This is an IRC bot for generating reports of changes in rakudo RT and GitHub issue trackers (which issues were resolved, updated, rejected, etc.). It can be addressed by its full name ('reportable6') or its short name ('report'). It takes snapshots of issue trackers periodically, and then you can ask it to generate a report for two given snapshots.
 
-~~You can find some extra examples in tests: [[reportable.t|https://github.com/perl6/whateverable/blob/master/xt/reportable.t]]~~
+~~You can find some extra examples in tests: [[reportable.rakutest|https://github.com/perl6/whateverable/blob/master/xt/reportable.rakutest]]~~
 
 See also: [Weekly, Monthly and Yearly reports](https://github.com/rakudo/rakudo/wiki/Ticket-updates)
 
