@@ -1,6 +1,6 @@
 This is an IRC bot for hugging users.
 
-You can find some extra examples in tests: [huggable.rakutest](https://github.com/perl6/whateverable/blob/master/xt/huggable.rakutest)
+You can find some extra examples in tests: [huggable.rakutest](https://github.com/perl6/whateverable/blob/main/xt/huggable.rakutest)
 
 ## Usage examples
 
