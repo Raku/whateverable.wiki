@@ -1,6 +1,6 @@
 This is an IRC bot that can transform things into links. There is no command to trigger the bot, it will respond automatically.
 
-You can find some extra examples in tests: [[linkable.t|https://github.com/perl6/whateverable/blob/master/xt/linkable.t]]
+You can find some extra examples in tests: [[linkable.rakutest|https://github.com/perl6/whateverable/blob/master/xt/linkable.rakutest]]
 
 ## Usage examples
 
