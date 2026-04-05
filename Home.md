@@ -32,6 +32,7 @@ Help pages:
 * [[Sourceable]] – find code definitions in Rakudo's source code
 * [[Linkable]] 🆕 – turn things into links
 * [[Buildable]] 🆕🆕🆕 – build Rakudo and MoarVM and report the status
+* [[Huggable]] 🆕🆕🆕 – simply give hugs to users
 
 See also [latest gists](https://gist.github.com/Whateverable). A lot of usage examples can be found there.
 
