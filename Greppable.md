@@ -2,7 +2,7 @@ This is an IRC bot for grepping through the module ecosystem. It can be addresse
 
 Functionally it does ``git grep -I --perl-regexp --line-number -e …`` inside [perl6-all-modules](https://github.com/moritz/perl6-all-modules) repository. You can do it yourself just as easily, with the only exception that you won't get links to the sources.
 
-You can find some extra examples in tests: [[greppable.t|https://github.com/perl6/whateverable/blob/master/xt/greppable.t]]
+You can find some extra examples in tests: [[greppable.rakutest|https://github.com/perl6/whateverable/blob/master/xt/greppable.rakutest]]
 
 **⚠ please note that it takes a perl*5* regex, not something else.**
 
